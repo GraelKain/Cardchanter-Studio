@@ -38,7 +38,9 @@ An offline visual editor for cards and components for tabletop games. Build a te
 
 ## Platform and status
 
-**V4 Test Portable** is an internal Windows x64 test build. Future public Portable builds can be distributed through GitHub Releases. The editor, project files, and exports work locally without an account or internet connection. After obtaining an authorized copy, run the Portable application and follow the [user guide](docs/USER_GUIDE.md).
+Cardchanter Studio is **freeware and closed source**. This repository is the official channel for Windows builds, updates, documentation, and feedback. Public distribution consists of ready-to-run builds. The editor, project files, and exports work locally without an account or internet connection.
+
+**V4 Test Portable** is an internal Windows x64 test build. Public downloads and updates will appear in [GitHub Releases](https://github.com/GraelKain/Cardchanter-Studio/releases). To report a bug or suggest a feature, [open an issue](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose).
 
 The validated desktop environment is Windows 11 Pro x64. Minimum hardware requirements and other platforms are pending validation.
 

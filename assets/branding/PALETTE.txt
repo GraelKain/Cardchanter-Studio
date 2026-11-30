@@ -1,0 +1,3 @@
+Cardchanter Studio UI palette (suggested; verify contrast):
+DARK bg #111726, panel #192236, raised #27344A, line #35435C, text #ECF3FB, muted #A9B6CE, accent cyan #57DDE6, secondary violet #A78BFA, selected #283551, workspace #101624
+LIGHT bg #F1F4FA, panel #FFFFFF, raised #E6EBF5, line #C8D3E4, text #1B2840, muted #57667F, accent teal #087E88, secondary violet #6751B5, selected #E4E3FA, workspace #EBEFF7

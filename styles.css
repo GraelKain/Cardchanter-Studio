@@ -96,6 +96,10 @@ h1 { font-size: clamp(2.8rem, 5vw, 5.35rem); letter-spacing: -.06em; }
 .full-grid figcaption { display: flex; flex-direction: column; flex: 1; align-items: start; margin: 15px 3px 4px; }
 .full-grid h2 { font-size: clamp(1.13rem, 2vw, 1.42rem); margin-block: 3px 8px; }
 .full-grid .original { margin-top: auto; padding-top: 12px; }
+.distribution { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-block: 49px; }
+.distribution h2 { font-size: clamp(1.4rem, 3vw, 2.15rem); margin-bottom: 8px; }
+.distribution p { color: var(--muted); max-width: 61ch; }
+.distribution .actions { margin-top: 0; }
 .site-footer { border-top: 1px solid #283651; }
 .site-footer .bar { min-height: 80px; }
 .site-footer p { color: var(--muted); font-size: .84rem; }

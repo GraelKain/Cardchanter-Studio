@@ -1,15 +1,21 @@
 ---
 name: Feature request / Предложить функцию
-about: Describe a workflow Cardchanter Studio could improve
+about: Suggest an improvement / Предложить улучшение
 title: ''
 labels: ''
 ---
 
 **Use case / Сценарий**
 
-What are you creating, and where do you get stuck?
-Что вы создаёте и на каком шаге возникают затруднения?
+What are you making, and which step could be easier?
+Что вы создаёте и на каком шаге можно упростить работу?
 
 **Proposed behaviour / Предлагаемое поведение**
 
-**Current workaround or example / Текущий обходной путь или пример**
+**Current workaround / Текущий обходной путь**
+
+**App version and Windows version, if relevant / Версия приложения и Windows, если важно**
+
+Issues are public. Share synthetic examples or scrubbed screenshots only.
+
+Задачи открыты всем. Прикладывайте только синтетические примеры или снимки без личных и закрытых данных.

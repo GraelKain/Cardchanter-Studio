@@ -1,11 +1,13 @@
 ---
 name: Bug report / Сообщить об ошибке
-about: Report a reproducible problem in Cardchanter Studio
+about: Report a reproducible problem / Сообщить о воспроизводимой ошибке
 title: ''
 labels: ''
 ---
 
-**Build and Windows version / Версия сборки и Windows**
+**Cardchanter Studio version / Версия Cardchanter Studio**
+
+**Windows version / Версия Windows**
 
 **Steps to reproduce / Шаги воспроизведения**
 
@@ -17,7 +19,8 @@ labels: ''
 
 **Actual result / Фактический результат**
 
-**Optional screenshot or minimal example / Скриншот или минимальный пример**
+**Optional screenshot or example / Снимок или пример по желанию**
 
-Use a synthetic example. Remove personal data and private content before uploading.
-Используйте учебный пример. Уберите личные данные и закрытые материалы перед загрузкой.
+Share a small synthetic example or a screenshot you have scrubbed. Issues are public. Remove personal data, private project files, and sensitive paths before uploading.
+
+Приложите небольшой синтетический пример или очищенный снимок. Задачи открыты всем. Перед загрузкой удалите личные данные, закрытые файлы проектов и чувствительные пути.

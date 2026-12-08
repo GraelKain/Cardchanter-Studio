@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Design a template, populate a deck from data, and export cards ready to share or print.">
+    <meta name="description" content="A local studio for tabletop game and tabletop RPG materials. Design card templates, build decks from data, and export for print.">
     <meta name="color-scheme" content="dark">
-    <title>Cardchanter Studio · Offline tabletop card editor</title>
+    <title>Cardchanter Studio · Local studio for tabletop games</title>
     <link rel="icon" href="assets/branding/cardchanter-app-64.png" type="image/png">
     <link rel="alternate" hreflang="ru" href="index.ru.html">
     <link rel="stylesheet" href="styles.css">
@@ -16,9 +16,10 @@
     <header class="site-header">
       <div class="shell bar">
         <a class="brand" href="index.html"><img src="assets/branding/cardchanter-app-64.png" width="36" height="36" alt="">Cardchanter Studio</a>
-        <nav>
+        <nav aria-label="Main navigation">
           <a href="index.html#editor">Editor</a>
           <a href="showcase.html">Showcase</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.md">Guide</a>
         </nav>
         <a class="language" href="index.ru.html" hreflang="ru" lang="ru">Русский</a>
       </div>
@@ -26,14 +27,13 @@
     <main id="main">
       <section class="hero shell">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span>OFFLINE CARD EDITOR</p>
-          <h1>Make cards for<br> your tabletop game.</h1>
-          <p class="lede">Design a template, populate a deck from data, and export cards ready to share or print.</p>
+          <h1>Make cards for your tabletop game.</h1>
+          <p class="lede">Cardchanter Studio is a local studio for tabletop game and tabletop RPG materials. The card editor is available in V6.</p>
           <div class="actions">
-            <a class="button primary" href="showcase.html">Explore the showcase <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#editor">See the editor</a>
+            <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases">Windows x64 Portable · Releases <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="showcase.html">Explore the showcase</a>
           </div>
-          <p class="platform">Windows desktop · Freeware · Closed source</p>
+          <p class="platform">First public V6 test in preparation. Published builds appear in Releases.</p>
         </div>
         <section class="featured" aria-labelledby="featured-title">
           <div class="featured-head">
@@ -80,7 +80,7 @@
             <div>
               <p class="eyebrow"><span></span>THE WORKSPACE</p>
               <h2>From a template to a deck</h2>
-              <p class="lede">Lay out a card, bind its content to your data, and preview each record on the canvas.</p>
+              <p class="lede">Lay out a card, bind its content to data, and preview each record. The screenshots below show an earlier build.</p>
             </div>
             <div class="theme-switch" role="group" aria-label="Editor theme" hidden>
               <button type="button" aria-pressed="true">Dark</button>
@@ -99,16 +99,17 @@
             <noscript><a class="original" href="assets/screenshots/editor-light.png">Light · Open full-size screenshot <span aria-hidden="true">↗</span></a></noscript>
           </div>
           <div class="capabilities">
-            <section><h3>Design the card</h3><p>Arrange layers and groups on a visual canvas. Build with rich text, inline icons, gradients, textures, shadows, and glow.</p></section>
-            <section><h3>Build a collection</h3><p>Map CSV or XLSX fields to a reusable template. Give an individual card its own image or styling.</p></section>
-            <section><h3>Export and print</h3><p>Export PNGs in batches or lay cards out on PDF print sheets. Package the project and its resources as a portable .ccht file.</p></section>
+            <section><h3>Design the card</h3><p>Start with the wizard or a blank canvas. Style editable layers with text, images, textures, presets, bulk editing, and the formatting brush.</p></section>
+            <section><h3>Build a deck</h3><p>Bind CSV or XLSX data to reusable templates. Browse, search, and filter the table or gallery. Recover interrupted work as a separate project copy.</p></section>
+            <section><h3>Export and print</h3><p>Export PNG, JPEG, or WebP with reusable profiles and filename patterns. Set up duplex PDF print sheets with bleed and crop marks.</p></section>
           </div>
         </div>
       </section>
       <section class="distribution shell">
         <div>
           <h2>Official releases and support</h2>
-          <p>Free Windows builds and updates will appear on GitHub. V4 Test Portable is an internal test build.</p>
+          <p>Cardchanter Studio is free to use and closed source. Projects and exports work offline without an account. Supporting development is voluntary.</p>
+          <p>The main workflows are available in English and Russian. Some detailed screens and diagnostics are still in Russian.</p>
         </div>
         <div class="actions">
           <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
@@ -119,7 +120,11 @@
     <footer class="site-footer">
       <div class="shell bar">
         <a class="brand" href="index.html"><img src="assets/branding/cardchanter-app-64.png" width="30" height="30" alt="">Cardchanter Studio</a>
-        <p>An offline editor for tabletop game cards.</p>
+        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="32" height="32" alt=""><span>Cardchanter Studio by Unauthorized Alchemy<small>Useful software. Questionable rituals.</small></span></p>
+        <nav aria-label="Project links">
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/ROADMAP.md">Roadmap</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/CHANGELOG.md">Changelog</a>
+        </nav>
       </div>
     </footer>
   </body>

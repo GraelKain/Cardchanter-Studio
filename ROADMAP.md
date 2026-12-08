@@ -2,8 +2,13 @@
 
 # Roadmap
 
-- Stabilize the Windows Portable workflow and verify project recovery, export consistency, and operation on lower-spec hardware.
-- Explore text autofit and adaptive layout with overflow warnings.
-- Consider virtual tabletop export if demand and a target format are confirmed.
+| Stage | Scope | Status |
+| --- | --- | --- |
+| V5 | Card editor foundation: layouts, rich text, artwork, reusable styles, data imports, portable projects, and duplex PDF | Stable baseline |
+| V6 | Card creation and automation: presets, bulk editing, formatting brush, gallery, recovery, export profiles, first-card wizard, and RU/EN | Implemented. Public test build in preparation |
+| V7 | Token Designer: token shapes, transparent artwork, and print layout | Next stage |
+| V8 | Board Designer: grids, tiles, zones, and board layouts | Planned |
+| V9 | Rulebook Editor: pages, chapters, typography, and reusable content | Planned |
+| V10 | Packaging Designer: box layouts, fold and cut lines, and print preparation | Planned |
 
-Dates for public Portable releases have yet to be set.
+Future stages describe planned capabilities. Release dates are open. [Changelog](CHANGELOG.md) · [Feedback](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)

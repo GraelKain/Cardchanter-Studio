@@ -2,14 +2,27 @@
 
 # Changelog
 
+## V6 Portable · public test
+
+- Card creation wizard with editable starter designs and a blank-canvas option.
+- Data-driven appearance presets, bulk layer editing, and a formatting brush.
+- Card gallery and optional table thumbnails with search, filters, and sorting.
+- Autosave and recovery as a separate copy.
+- PNG, JPEG, and WebP export with DPI, quality, filename patterns, reusable profiles, and an option to export only changed cards.
+- Live English and Russian switching for the main workflows. Some detailed screens and diagnostics remain in Russian.
+
+## V5
+
+- Shape masks, gradients and texture fills, effects, and SVG artwork.
+- Text autofit, adaptive layout, and position links. Shared styles, a project palette, and data-driven appearance and visibility.
+- Card backs, duplex PDF, print proofs, and bleed. A local component library, workspace layouts, and find and replace.
+
 ## V4 Test Portable · 26 November 2026
 
-Internal Windows x64 test build.
+Earlier Windows x64 test build.
 
 - Canvas zoom up to 1000% and copy, paste, and duplication of elements or groups across templates in a project.
 - Underline, strikethrough, and bold/italic handling for mixed text styles.
 - External and embedded resources, self-contained copies, unpacking, and relinking missing assets.
 - Updated silver-lavender light theme, outer shadows, and glow.
 - Fixed caret position after applying inline formatting.
-
-QA covered project reopening, storage modes, PNG export and print PDF. Two repeat runs of one large-template test found 8–9 pixels differing by one channel value after reopening. A rapid right-click followed by left-click may be interpreted as a double-click in a group.

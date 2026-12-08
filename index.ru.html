@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Оформите шаблон, заполните колоду данными и экспортируйте карточки для публикации или печати.">
+    <meta name="description" content="Локальная студия создания игровых материалов для настольных игр и НРИ. Оформляйте шаблоны, собирайте колоды из данных и готовьте их к печати.">
     <meta name="color-scheme" content="dark">
-    <title>Cardchanter Studio · Офлайн-редактор карточек для настольных игр</title>
+    <title>Cardchanter Studio · Локальная студия для настольных игр</title>
     <link rel="icon" href="assets/branding/cardchanter-app-64.png" type="image/png">
     <link rel="alternate" hreflang="en" href="index.html">
     <link rel="stylesheet" href="styles.css">
@@ -16,9 +16,10 @@
     <header class="site-header">
       <div class="shell bar">
         <a class="brand" href="index.ru.html"><img src="assets/branding/cardchanter-app-64.png" width="36" height="36" alt="">Cardchanter Studio</a>
-        <nav>
+        <nav aria-label="Основная навигация">
           <a href="index.ru.html#editor">Редактор</a>
           <a href="showcase.ru.html">Галерея работ</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.ru.md">Руководство</a>
         </nav>
         <a class="language" href="index.html" hreflang="en" lang="en">English</a>
       </div>
@@ -26,14 +27,13 @@
     <main id="main">
       <section class="hero shell">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span>ОФЛАЙН-РЕДАКТОР КАРТОЧЕК</p>
-          <h1>Создавайте карточки<br> для настольных игр.</h1>
-          <p class="lede">Оформите шаблон, заполните колоду данными и экспортируйте карточки для публикации или печати.</p>
+          <h1>Создавайте карточки для настольных игр.</h1>
+          <p class="lede">Cardchanter Studio — локальная студия создания игровых материалов для настольных игр и НРИ. В V6 доступен редактор карточек.</p>
           <div class="actions">
-            <a class="button primary" href="showcase.ru.html">Смотреть галерею <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#editor">Посмотреть редактор</a>
+            <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1">Скачать V6 Portable · Windows x64 <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="showcase.ru.html">Смотреть галерею</a>
           </div>
-          <p class="platform">Windows · Бесплатное ПО с закрытым кодом</p>
+          <p class="platform">Первая публичная тестовая сборка. В ZIP входит Portable EXE без цифровой подписи.</p>
         </div>
         <section class="featured" aria-labelledby="featured-title">
           <div class="featured-head">
@@ -80,7 +80,7 @@
             <div>
               <p class="eyebrow"><span></span>РАБОЧАЯ ОБЛАСТЬ</p>
               <h2>От шаблона до колоды</h2>
-              <p class="lede">Оформите карточку, привяжите её содержимое к данным и проверьте каждую запись на холсте.</p>
+              <p class="lede">Оформите карточку, привяжите её содержимое к данным и проверьте каждую запись. Ниже снимки из более ранней сборки.</p>
             </div>
             <div class="theme-switch" role="group" aria-label="Тема редактора" hidden>
               <button type="button" aria-pressed="true">Тёмная</button>
@@ -99,16 +99,17 @@
             <noscript><a class="original" href="assets/screenshots/editor-light.png">Светлая · Открыть снимок в полном размере <span aria-hidden="true">↗</span></a></noscript>
           </div>
           <div class="capabilities">
-            <section><h3>Оформите карточку</h3><p>Управляйте слоями и группами на холсте. Добавляйте форматированный текст, инлайн-иконки, градиенты, текстуры, тени и свечение.</p></section>
-            <section><h3>Соберите коллекцию</h3><p>Свяжите поля CSV или XLSX с общим шаблоном. Меняйте иллюстрацию или оформление отдельной карточки.</p></section>
-            <section><h3>Экспортируйте и печатайте</h3><p>Выгружайте PNG наборами или раскладывайте карточки на листах PDF. Для переноса сохраните проект с ресурсами в файле .ccht.</p></section>
+            <section><h3>Оформите карточку</h3><p>Начните с мастера или пустого холста. Используйте редактируемые слои, текст, изображения, текстуры, пресеты, массовую правку и кисть оформления.</p></section>
+            <section><h3>Соберите колоду</h3><p>Привяжите данные CSV или XLSX к шаблонам. Просматривайте карточки в таблице или галерее с поиском и фильтрами. Восстанавливайте работу отдельной копией.</p></section>
+            <section><h3>Экспортируйте и печатайте</h3><p>Экспортируйте PNG, JPEG и WebP с профилями и шаблонами имён. Готовьте двусторонние листы PDF с вылетами и метками реза.</p></section>
           </div>
         </div>
       </section>
       <section class="distribution shell">
         <div>
           <h2>Официальные релизы и обратная связь</h2>
-          <p>Бесплатные сборки и обновления для Windows будут доступны на GitHub. V4 Test Portable — внутренняя тестовая сборка.</p>
+          <p>Cardchanter Studio бесплатна, исходный код закрыт. Проекты и экспорт работают локально без аккаунта. Поддержка разработки добровольная.</p>
+          <p>Основные сценарии доступны на русском и английском. Часть подробных окон и диагностики пока на русском.</p>
         </div>
         <div class="actions">
           <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
@@ -119,7 +120,11 @@
     <footer class="site-footer">
       <div class="shell bar">
         <a class="brand" href="index.ru.html"><img src="assets/branding/cardchanter-app-64.png" width="30" height="30" alt="">Cardchanter Studio</a>
-        <p>Офлайн-редактор карточек для настольных игр.</p>
+        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="32" height="32" alt=""><span>Cardchanter Studio by Unauthorized Alchemy<small>Полезный софт. Сомнительные ритуалы.</small></span></p>
+        <nav aria-label="Ссылки проекта">
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/ROADMAP.ru.md">Дорожная карта</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/CHANGELOG.ru.md">История изменений</a>
+        </nav>
       </div>
     </footer>
   </body>

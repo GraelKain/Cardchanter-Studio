@@ -8,9 +8,9 @@
 
 A local studio for creating materials for tabletop games and tabletop RPGs. The card editor is available in V6. Editors for tokens, boards, rulebooks, and packaging are on the roadmap.
 
-**[Windows x64 Portable · GitHub Releases](https://github.com/GraelKain/Cardchanter-Studio/releases)**
+**[Download V6 Portable for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)**
 
-V6 is being prepared for its first public test. Published downloads appear in Releases. Cardchanter Studio is free to use and closed source. The editor, projects, and exports work offline without an account. Supporting development is voluntary. [Terms of use](TERMS.md)
+V6 is the first public test build. Cardchanter Studio is free to use and closed source. The editor, projects, and exports work offline without an account. Supporting development is voluntary. [All releases](https://github.com/GraelKain/Cardchanter-Studio/releases) · [Terms of use](TERMS.md)
 
 [Website](https://graelkain.github.io/Cardchanter-Studio/) · [User guide](docs/USER_GUIDE.md) · [Showcase](SHOWCASE.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Feedback](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
 

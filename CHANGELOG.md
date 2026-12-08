@@ -4,6 +4,8 @@
 
 ## V6 Portable · public test
 
+[Windows x64 download and release notes](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)
+
 - Card creation wizard with editable starter designs and a blank-canvas option.
 - Data-driven appearance presets, bulk layer editing, and a formatting brush.
 - Card gallery and optional table thumbnails with search, filters, and sorting.

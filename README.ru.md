@@ -8,9 +8,9 @@
 
 Локальная студия создания игровых материалов для настольных игр и НРИ. В V6 доступен редактор карточек. Редакторы жетонов, игровых полей, книг правил и упаковки запланированы.
 
-**[Windows x64 Portable · GitHub Releases](https://github.com/GraelKain/Cardchanter-Studio/releases)**
+**[Скачать V6 Portable для Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)**
 
-Готовится первая публичная тестовая версия V6. Опубликованные сборки появятся в Releases. Cardchanter Studio бесплатна, исходный код закрыт. Редактор, проекты и экспорт работают локально без аккаунта и интернета. Поддержка разработки добровольная. [Условия использования](TERMS.ru.md)
+V6 — первая публичная тестовая сборка. Cardchanter Studio бесплатна, исходный код закрыт. Редактор, проекты и экспорт работают локально без аккаунта и интернета. Поддержка разработки добровольная. [Все релизы](https://github.com/GraelKain/Cardchanter-Studio/releases) · [Условия использования](TERMS.ru.md)
 
 [Сайт](https://graelkain.github.io/Cardchanter-Studio/index.ru.html) · [Руководство](docs/USER_GUIDE.ru.md) · [Галерея работ](SHOWCASE.ru.md) · [История изменений](CHANGELOG.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Обратная связь](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
 

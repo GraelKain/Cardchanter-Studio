@@ -14,11 +14,11 @@ Cardchanter Studio is free to use and closed source. Supporting development is v
 
 **[Download V6 Portable for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)**
 
-V6 Portable is the available public test build. It includes the card editor. **V1 RC** is the four-editor release candidate described below. It was prepared for limited testing and has no public download.
+V6 Portable is the available public test build. It includes the card editor. **V1.0** is the planned first stable release, with four editors. It is undergoing release testing and has no public download.
 
 [V6 user guide](docs/USER_GUIDE.md) · [All public releases](https://github.com/GraelKain/Cardchanter-Studio/releases)
 
-## Four editors in V1 RC
+## Four editors in V1.0
 
 | Editor | What you can make |
 | --- | --- |
@@ -27,7 +27,7 @@ V6 Portable is the available public test build. It includes the card editor. **V
 | **Boards** | Game boards and location maps from a blank canvas or an imported image. Add square or hex grids, paint tiles, and place zones, tracks, and markers. |
 | **Character sheets** | Multi-page templates and individual character records. Arrange sections, stats, checkboxes, tracks, and tables. Export blank forms or completed sheets. |
 
-## Features in V1 RC
+## Features in V1.0
 
 - **Templates and batch card creation.** Connect text and artwork layers to data fields. Each record populates a card from its template. Review cards in the table or gallery and select the records to export.
 - **CSV and XLSX.** Import and export card data, map columns to fields, and update existing records using a matching key.
@@ -41,8 +41,8 @@ V6 Portable is the available public test build. It includes the card editor. **V
 
 ## Card editor preview
 
-The screenshot is from an earlier build. [Dark theme](site/assets/screenshots/editor-dark.png) · [Light theme](site/assets/screenshots/editor-light.png)
+The screenshot shows the V1.0 build in testing. [Earlier light-theme screenshot](site/assets/screenshots/editor-light.png)
 
-![Earlier Cardchanter Studio editor with a card, layers, and properties visible](site/assets/screenshots/editor-dark.png)
+![Cardchanter Studio V1.0 card editor with layers and properties](site/assets/v1/en/editor.webp)
 
 [Card showcase](SHOWCASE.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Website](https://graelkain.github.io/Cardchanter-Studio/) · [Feedback on GitHub](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)

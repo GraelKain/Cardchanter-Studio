@@ -2,13 +2,19 @@
 
 # Changelog
 
-## In development · after the tested V1 RC build
+## V1.0 · in preparation
+
+- Preparing the first stable Windows x64 release with Installer and Portable distributions.
+- The four editors share a local project. The Ash Watch is included as a demonstration project.
+- Added an About dialog with the application version and configured the Installer to open associated `.ccht` project files.
+
+## After V1 RC · earlier development
 
 - Added a hexagon as a geometric layer shape, with a regular hexagon as its default proportions.
 
 ## V1 RC · limited testing
 
-V1 RC brings together the card, token, board, and character sheet editors. This release candidate has no public download. V6 Portable remains the public test build.
+V1 RC brought together the card, token, board, and character sheet editors in a candidate prepared for limited testing.
 
 - All four component types can share one local project, including its resources and autosave snapshots. A packaged RC was used to create, save, reopen, and export a mixed project in PNG and PDF.
 - Inline images support separate left and right offsets. Negative offsets let adjacent images overlap.

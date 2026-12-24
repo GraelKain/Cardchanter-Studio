@@ -2,7 +2,7 @@
 
 ## English
 
-**Cardchanter Studio by Unauthorized Alchemy** is a local studio for tabletop game and tabletop RPG materials. This first public test includes the card editor for Windows x64. Token, board, rulebook, and packaging editors are planned. The app is free to use, closed source, and works offline without an account. Support is voluntary.
+**Cardchanter Studio by Unauthorized Alchemy** is a local studio for tabletop game and tabletop RPG materials. This first public test includes the card editor for Windows x64. The app is free to use, closed source, and works offline without an account. Support is voluntary.
 
 **What’s new in V6**
 
@@ -23,7 +23,7 @@
 
 ## Русский
 
-**Cardchanter Studio by Unauthorized Alchemy** — локальная студия создания игровых материалов для настольных игр и НРИ. В первой публичной тестовой версии для Windows x64 доступен редактор карточек. Редакторы жетонов, полей, книг правил и упаковки запланированы. Программа бесплатна, с закрытым исходным кодом и работает офлайн без аккаунта. Поддержка разработки добровольная.
+**Cardchanter Studio by Unauthorized Alchemy** — локальная студия создания игровых материалов для настольных игр и НРИ. В первой публичной тестовой версии для Windows x64 доступен редактор карточек. Программа бесплатна, с закрытым исходным кодом и работает офлайн без аккаунта. Поддержка разработки добровольная.
 
 **Новое в V6**
 

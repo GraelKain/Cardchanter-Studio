@@ -2,6 +2,8 @@
 
 # Руководство Cardchanter Studio
 
+В этом руководстве описан редактор карточек из публичной тестовой сборки V6 Portable. Кандидат с четырьмя редакторами описан в [обзоре V1 RC](../README.ru.md#четыре-редактора-в-v1-rc).
+
 ## Скачивание и первый запуск
 
 1. Откройте [релиз V6 Portable для Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1). Скачайте вложение с подписью **Cardchanter Studio V6 Portable.zip** и сверьте SHA-256 с суммой в описании релиза. GitHub сохраняет имя файла как `Cardchanter.Studio.V6.Portable.zip`.

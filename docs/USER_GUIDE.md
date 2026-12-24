@@ -2,6 +2,8 @@
 
 # Cardchanter Studio user guide
 
+This guide covers the card editor in the public V6 Portable test build. See the [V1 RC overview](../README.md#four-editors-in-v1-rc) for the four-editor release candidate.
+
 ## Download and start
 
 1. Open the [V6 Portable release for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1). Download the asset labelled **Cardchanter Studio V6 Portable.zip** and compare its SHA-256 with the release notes. GitHub stores the filename as `Cardchanter.Studio.V6.Portable.zip`.

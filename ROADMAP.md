@@ -4,11 +4,15 @@
 
 | Stage | Scope | Status |
 | --- | --- | --- |
-| V5 | Card editor foundation: layouts, rich text, artwork, reusable styles, data imports, portable projects, and duplex PDF | Stable baseline |
-| V6 | Card creation and automation: presets, bulk editing, formatting brush, gallery, recovery, export profiles, first-card wizard, and RU/EN | Implemented. [Public test build](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1) |
-| V7 | Token Designer: token shapes, transparent artwork, and print layout | Next stage |
-| V8 | Board Designer: grids, tiles, zones, and board layouts | Planned |
-| V9 | Rulebook Editor: pages, chapters, typography, and reusable content | Planned |
-| V10 | Packaging Designer: box layouts, fold and cut lines, and print preparation | Planned |
+| V5 | Card editor foundation with layered layouts, text and artwork, reusable styles, data import, and duplex PDF | Earlier development milestone |
+| V6 | Card creation wizard, data-driven presets, bulk editing, gallery, crash recovery, and export profiles | [Public Windows x64 test build](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1) |
+| V7–V9 | Token, board, and character sheet editors | Implemented in V1 RC |
+| V1 RC | Four editors in one project with PNG and print PDF workflows for each component type | Release candidate prepared for limited testing, with no public download |
 
-Future stages describe planned capabilities. Release dates are open. [Changelog](CHANGELOG.md) · [Feedback](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
+## Development focus
+
+Development will extend and refine the four existing editors. Priorities are easier template editing and batch work for cards, clearer variant and print workflows for tokens, smoother map and grid editing for boards, and easier template layout and filling for character sheets.
+
+Across all four editors, the focus is on usability, performance, saving and recovery, and reliable export and print workflows. Release dates have yet to be announced.
+
+[Changelog](CHANGELOG.md) · [Feedback on GitHub](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)

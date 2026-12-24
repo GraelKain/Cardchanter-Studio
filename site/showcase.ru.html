@@ -3,100 +3,131 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Пять карточек, созданных в Cardchanter Studio, от тёмного фэнтези до современного минимализма. Любую карточку можно открыть в исходном PNG.">
+    <meta name="description" content="Шесть карточек реликвий, пять дизайнов жетонов, затопленное аббатство и лист персонажа собраны в одном проекте в стиле тёмного фэнтези.">
+    <meta name="theme-color" content="#111726">
     <meta name="color-scheme" content="dark">
-    <title>Галерея работ · Cardchanter Studio</title>
+    <title>Галерея · Cardchanter Studio</title>
     <link rel="icon" href="assets/branding/cardchanter-app-64.png" type="image/png">
     <link rel="alternate" hreflang="en" href="showcase.html">
     <link rel="stylesheet" href="styles.css">
-    
+    <script defer src="image-viewer.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Перейти к содержимому</a>
     <header class="site-header">
-      <div class="shell bar">
+      <div class="shell header-inner">
         <a class="brand" href="index.ru.html"><img src="assets/branding/cardchanter-app-64.png" width="36" height="36" alt="">Cardchanter Studio</a>
-        <nav aria-label="Основная навигация">
-          <a href="index.ru.html#editor">Редактор</a>
-          <a href="showcase.ru.html" aria-current="page">Галерея работ</a>
-          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.ru.md">Руководство</a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="index.ru.html#editor">Редакторы</a>
+          <a href="index.ru.html#features">Возможности</a>
+          <a href="showcase.ru.html" aria-current="page">Галерея</a>
+          <a href="index.ru.html#download">Скачать</a>
         </nav>
         <a class="language" href="showcase.html" hreflang="en" lang="en">English</a>
       </div>
     </header>
-    <main id="main" class="collection shell">
-      <div class="collection-intro">
-        <a class="back" href="index.ru.html"><span aria-hidden="true">←</span> Вернуться к обзору</a>
-        <h1>Галерея работ</h1>
-        <p class="lede">Пять карточек, созданных в Cardchanter Studio, от тёмного фэнтези до современного минимализма. Любую карточку можно открыть в исходном PNG.</p>
+    <main class="shell collection" id="main">
+      <header class="collection-header">
+        <a class="text-link back" href="index.ru.html"><span aria-hidden="true">←</span> К обзору приложения</a>
+        <p class="eyebrow">Демонстрационный проект V1 RC</p>
+        <h1>Пепельный дозор</h1>
+        <p class="hero-lede">Шесть карточек реликвий, пять дизайнов жетонов, затопленное аббатство и лист персонажа собраны в одном проекте в стиле тёмного фэнтези.</p>
+      </header>
+      <figure class="collection-cover">
+        <a class="image-link" href="assets/ash-watch/ru/overview.webp" data-view-image aria-label="В полном размере · Проект «Пепельный дозор» с картой, шестью карточками, листом персонажа и жетонами">
+              <img src="assets/ash-watch/ru/overview-960.webp" srcset="assets/ash-watch/ru/overview-960.webp 960w, assets/ash-watch/ru/overview.webp 1920w" sizes="(min-width: 1300px) 1240px, 94vw" width="1920" height="1080" alt="Проект «Пепельный дозор» с картой, шестью карточками, листом персонажа и жетонами" fetchpriority="high">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+      </figure>
+      <div class="pieces-grid">
+        <figure class="piece">
+          <a class="image-link" href="assets/ash-watch/ru/deck.webp" data-view-image aria-label="В полном размере · Реликвии и рубашка">
+              <img src="assets/ash-watch/ru/deck-960.webp" srcset="assets/ash-watch/ru/deck-960.webp 960w, assets/ash-watch/ru/deck.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Реликвии и рубашка" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+          <figcaption><h2>Реликвии и рубашка</h2><p>Шесть записей, один шаблон и общая рубашка.</p></figcaption>
+        </figure>
+        <figure class="piece">
+          <a class="image-link" href="assets/ash-watch/ru/tokens.webp" data-view-image aria-label="В полном размере · Набор жетонов">
+              <img src="assets/ash-watch/ru/tokens-960.webp" srcset="assets/ash-watch/ru/tokens-960.webp 960w, assets/ash-watch/ru/tokens.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Набор жетонов" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+          <figcaption><h2>Набор жетонов</h2><p>Пять форм и шесть прозрачных экспортов, в том числе два варианта фонаря.</p></figcaption>
+        </figure>
+        <figure class="piece">
+          <a class="image-link" href="assets/ash-watch/ru/board.webp" data-view-image aria-label="В полном размере · Затопленное аббатство">
+              <img src="assets/ash-watch/ru/board-960.webp" srcset="assets/ash-watch/ru/board-960.webp 960w, assets/ash-watch/ru/board.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Затопленное аббатство" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+          <figcaption><h2>Затопленное аббатство</h2><p>Квадратная сетка, дамба, клуатр и звонница.</p></figcaption>
+        </figure>
+        <figure class="piece">
+          <a class="image-link" href="assets/ash-watch/ru/sheet.webp" data-view-image aria-label="В полном размере · Лист персонажа">
+              <img src="assets/ash-watch/ru/sheet-960.webp" srcset="assets/ash-watch/ru/sheet-960.webp 960w, assets/ash-watch/ru/sheet.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Лист персонажа" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+          <figcaption><h2>Лист персонажа</h2><p>Бланк A4 рядом с заполненным экземпляром.</p></figcaption>
+        </figure>
       </div>
-      <div class="full-grid">
-        <figure class="work">
-              <a class="work-image" href="assets/showcase/01-dark-fantasy.png" aria-label="Открыть оригинал PNG · Печать затмения">
-                <img src="assets/showcase/01-dark-fantasy.png" alt="Печать затмения · Тёмное фэнтези" width="744" height="1039" loading="lazy">
-              </a>
-              <figcaption>
-                <p class="genre">Тёмное фэнтези</p>
-                <h2>Печать затмения</h2>
-                <p class="work-description">Медная рамка, печать затмения и выделенный жирным эффект ритуала.</p>
-                <a class="original" href="assets/showcase/01-dark-fantasy.png">Открыть оригинал PNG <span aria-hidden="true">↗</span></a>
-              </figcaption>
-            </figure>
-        <figure class="work">
-              <a class="work-image" href="assets/showcase/02-cyberpunk.png" aria-label="Открыть оригинал PNG · Нейронный разгон">
-                <img src="assets/showcase/02-cyberpunk.png" alt="Нейронный разгон · Киберпанк" width="744" height="1039" loading="lazy">
-              </a>
-              <figcaption>
-                <p class="genre">Киберпанк</p>
-                <h2>Нейронный разгон</h2>
-                <p class="work-description">Неоновая карточка импланта с ценой в зарядах и шкалой перегрева.</p>
-                <a class="original" href="assets/showcase/02-cyberpunk.png">Открыть оригинал PNG <span aria-hidden="true">↗</span></a>
-              </figcaption>
-            </figure>
-        <figure class="work">
-              <a class="work-image" href="assets/showcase/03-medieval-rpg.png" aria-label="Открыть оригинал PNG · Ключ смотрителя">
-                <img src="assets/showcase/03-medieval-rpg.png" alt="Ключ смотрителя · Средневековая НРИ" width="744" height="1039" loading="lazy">
-              </a>
-              <figcaption>
-                <p class="genre">Средневековая НРИ</p>
-                <h2>Ключ смотрителя</h2>
-                <p class="work-description">Латунный ключ на пергаменте с типом предмета и коротким правилом.</p>
-                <a class="original" href="assets/showcase/03-medieval-rpg.png">Открыть оригинал PNG <span aria-hidden="true">↗</span></a>
-              </figcaption>
-            </figure>
-        <figure class="work">
-              <a class="work-image" href="assets/showcase/04-sci-fi.png" aria-label="Открыть оригинал PNG · Мира Орт">
-                <img src="assets/showcase/04-sci-fi.png" alt="Мира Орт · Научная фантастика" width="744" height="1039" loading="lazy">
-              </a>
-              <figcaption>
-                <p class="genre">Научная фантастика</p>
-                <h2>Мира Орт</h2>
-                <p class="work-description">Карточка разведчицы с портретом, тремя показателями и действием сканирования.</p>
-                <a class="original" href="assets/showcase/04-sci-fi.png">Открыть оригинал PNG <span aria-hidden="true">↗</span></a>
-              </figcaption>
-            </figure>
-        <figure class="work">
-              <a class="work-image" href="assets/showcase/05-modern-minimalism.png" aria-label="Открыть оригинал PNG · Смена темпа">
-                <img src="assets/showcase/05-modern-minimalism.png" alt="Смена темпа · Современный минимализм" width="744" height="1039" loading="lazy">
-              </a>
-              <figcaption>
-                <p class="genre">Современный минимализм</p>
-                <h2>Смена темпа</h2>
-                <p class="work-description">Карточка реакции с геометрической иконкой и коротким описанием действия.</p>
-                <a class="original" href="assets/showcase/05-modern-minimalism.png">Открыть оригинал PNG <span aria-hidden="true">↗</span></a>
-              </figcaption>
-            </figure>
-      </div>
+      <section class="page-section" aria-labelledby="styles-title">
+        <header class="section-head"><h2 id="styles-title">Другие стили</h2><p>Ранние работы, от тёмного фэнтези до современного минимализма.</p></header>
+        <div class="legacy-grid">
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/01-dark-fantasy.png" data-view-image aria-label="В полном размере · Печать затмения">
+              <img src="assets/showcase/01-dark-fantasy-400.webp" width="400" height="559" alt="Печать затмения · Тёмное фэнтези" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Тёмное фэнтези</p><h3>Печать затмения</h3><p>Печать в медной рамке с эффектом ритуала.</p></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/02-cyberpunk.png" data-view-image aria-label="В полном размере · Нейронный разгон">
+              <img src="assets/showcase/02-cyberpunk-400.webp" width="400" height="559" alt="Нейронный разгон · Киберпанк" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Киберпанк</p><h3>Нейронный разгон</h3><p>Карточка импланта с зарядами и шкалой перегрева.</p></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/03-medieval-rpg.png" data-view-image aria-label="В полном размере · Ключ смотрителя">
+              <img src="assets/showcase/03-medieval-rpg-400.webp" width="400" height="559" alt="Ключ смотрителя · Средневековая НРИ" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Средневековая НРИ</p><h3>Ключ смотрителя</h3><p>Латунный ключ на пергаменте с коротким правилом.</p></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/04-sci-fi.png" data-view-image aria-label="В полном размере · Мира Орт">
+              <img src="assets/showcase/04-sci-fi-400.webp" width="400" height="559" alt="Мира Орт · Научная фантастика" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Научная фантастика</p><h3>Мира Орт</h3><p>Карточка разведчицы с характеристиками и сканированием.</p></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/05-modern-minimalism.png" data-view-image aria-label="В полном размере · Смена темпа">
+              <img src="assets/showcase/05-modern-minimalism-400.webp" width="400" height="559" alt="Смена темпа · Современный минимализм" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Современный минимализм</p><h3>Смена темпа</h3><p>Карточка реакции с геометрической иконкой.</p></figcaption>
+          </figure>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
-      <div class="shell bar">
-        <a class="brand" href="index.ru.html"><img src="assets/branding/cardchanter-app-64.png" width="30" height="30" alt="">Cardchanter Studio</a>
-        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="32" height="32" alt=""><span>Cardchanter Studio by Unauthorized Alchemy<small>Полезный софт. Сомнительные ритуалы.</small></span></p>
+      <div class="shell footer-inner">
+        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="36" height="36" alt="">Cardchanter Studio by Unauthorized Alchemy</p>
         <nav aria-label="Ссылки проекта">
           <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/ROADMAP.ru.md">Дорожная карта</a>
           <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/CHANGELOG.ru.md">История изменений</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/TERMS.ru.md">Условия использования</a>
         </nav>
       </div>
     </footer>
+    <dialog class="image-viewer" aria-label="В полном размере">
+      <div class="viewer-content">
+        <div class="viewer-toolbar">
+          <a class="text-link" data-original href="#" target="_blank" rel="noopener">Открыть в исходном размере <span aria-hidden="true">↗</span></a>
+          <button class="close-viewer" type="button" aria-label="Закрыть изображение">×</button>
+        </div>
+        <img data-viewed-image alt="">
+      </div>
+    </dialog>
   </body>
 </html>

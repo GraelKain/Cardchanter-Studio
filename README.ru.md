@@ -4,19 +4,23 @@
 
 # Cardchanter Studio
 
-**От Unauthorized Alchemy**
+<img src="site/assets/branding/unauthorized-alchemy.svg" width="36" height="36" alt="" />
+
+**От независимой студии [Unauthorized Alchemy](https://github.com/Unauthorized-Alchemy)**
+
+*Useful software. Questionable rituals.*
 
 Cardchanter Studio — настольная студия создания компонентов для настольных игр и НРИ. Создавайте карточки, жетоны, игровые поля и листы персонажей, храните их в одном проекте и готовьте к печати.
 
-Cardchanter Studio бесплатна, исходный код закрыт. Поддержка разработки добровольная. [Условия использования](TERMS.ru.md)
+Cardchanter Studio бесплатна, исходный код закрыт. [Условия использования](TERMS.ru.md)
 
 ## Публичная сборка
 
-**[Скачать Cardchanter Studio V1.0 для Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0)**
+**[Скачать Cardchanter Studio V1.0 для Windows x64](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v1.0.0)**
 
 V1.0 (1.0.0) — первый стабильный выпуск. Доступны Installer и Portable. В каждой поставке есть четыре редактора и редактируемый пример «Пепельный дозор».
 
-[Руководство по запуску V1.0](docs/QUICKSTART.ru.md) · [Все публичные релизы](https://github.com/GraelKain/Cardchanter-Studio/releases) · [Предыдущая тестовая сборка V6](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)
+[Руководство по запуску V1.0](docs/QUICKSTART.ru.md) · [Все публичные релизы](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases) · [Предыдущая тестовая сборка V6](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1)
 
 ## Четыре редактора в V1.0
 
@@ -45,4 +49,10 @@ V1.0 (1.0.0) — первый стабильный выпуск. Доступн�
 
 ![Редактор карточек Cardchanter Studio V1.0 с панелями слоёв и свойств](site/assets/v1/ru/editor.webp)
 
-[Галерея карточек](SHOWCASE.ru.md) · [История изменений](CHANGELOG.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Сайт](https://graelkain.github.io/Cardchanter-Studio/index.ru.html) · [Обратная связь на GitHub](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
+## Поддержать разработку
+
+Поддержка добровольная. Все редакторы и возможности экспорта остаются бесплатными. Вы можете помочь, если сообщите об ошибке или расскажете, как используете приложение. [Обратная связь на GitHub](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)
+
+<!-- Подтверждённые внешние ссылки на поддержку добавляются сюда, в README.md и на обе главные страницы. -->
+
+[Галерея карточек](SHOWCASE.ru.md) · [История изменений](CHANGELOG.ru.md) · [Дорожная карта](ROADMAP.ru.md) · [Сайт](https://unauthorized-alchemy.github.io/Cardchanter-Studio/index.ru.html)

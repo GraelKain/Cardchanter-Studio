@@ -19,7 +19,7 @@
 3. Open `border-archive.ccht` for the V6 demonstration. It includes rarity and faction presets, a shared back, and embedded artwork.
 4. If you are upgrading from V5, back up your projects, linked resources, and app profile. Open a copy of an existing project first.
 
-[User guide](https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.md) · [Share feedback](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
+[User guide](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/blob/main/docs/USER_GUIDE.md) · [Share feedback](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)
 
 ## Русский
 
@@ -40,7 +40,7 @@
 3. Откройте `border-archive.ccht`. В примере V6 есть пресеты редкости и фракций, общая рубашка и встроенные иллюстрации.
 4. При переходе с V5 сделайте резервную копию проектов, внешних ресурсов и профиля. Для первой проверки откройте копию существующего проекта.
 
-[Руководство](https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.ru.md) · [Обратная связь](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
+[Руководство](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/blob/main/docs/USER_GUIDE.ru.md) · [Обратная связь](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)
 
 ## ZIP SHA-256 / Контрольная сумма ZIP
 

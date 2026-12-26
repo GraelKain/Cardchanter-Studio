@@ -6,7 +6,7 @@ This guide covers the card editor in the earlier V6 Portable test build. For V1.
 
 ## Download and start
 
-1. Open the [V6 Portable release for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1). Download the asset labelled **Cardchanter Studio V6 Portable.zip** and compare its SHA-256 with the release notes. GitHub stores the filename as `Cardchanter.Studio.V6.Portable.zip`.
+1. Open the [V6 Portable release for Windows x64](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1). Download the asset labelled **Cardchanter Studio V6 Portable.zip** and compare its SHA-256 with the release notes. GitHub stores the filename as `Cardchanter.Studio.V6.Portable.zip`.
 2. Extract the whole ZIP to a new folder on a local drive. Run **Cardchanter Studio V6 Portable.exe**. The app works without installation, an account, or internet access for its main features. The test EXE is unsigned, so Windows may show a SmartScreen warning. Keep Windows protection enabled. If your system blocks the launch, use the feedback link below.
 3. In the welcome screen, open a sample or choose **Create with wizard**. Select a size and orientation, pick a design, and preview the card. The design stays editable as layers. For a blank canvas, choose **Blank project**.
 4. Choose English or Russian under **Interface language** on the welcome screen or in **Settings**. Some detailed panels and diagnostics are still in Russian.
@@ -36,4 +36,4 @@ Autosave stores independent recovery snapshots in your local profile. Set the in
 
 ## Send feedback
 
-Include the application version, Windows version, what you expected, and clear steps to reproduce the result. Share only a scrubbed screenshot or a synthetic example you can make public. [Open a feedback issue](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
+Include the application version, Windows version, what you expected, and clear steps to reproduce the result. Share only a scrubbed screenshot or a synthetic example you can make public. [Open a feedback issue](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)

@@ -4,7 +4,7 @@
 
 ## V1.0 · 1.0.0
 
-- First stable Windows x64 release with [Installer and Portable distributions](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0).
+- First stable Windows x64 release with [Installer and Portable distributions](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v1.0.0).
 - The four editors share a local project. The Ash Watch is included as a demonstration project.
 - Added an About dialog with the application version and configured the Installer to open associated `.ccht` project files.
 - Theme and print preferences persist across sessions. The uninstaller removes its own file association and preserves another application’s registration.
@@ -39,7 +39,7 @@ V1 RC brought together the card, token, board, and character sheet editors in a 
 
 ## V6 Portable · public test
 
-[Windows x64 download and release notes](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)
+[Windows x64 download and release notes](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1)
 
 - Card creation wizard with editable starter designs and a blank-canvas option.
 - Data-driven appearance presets, bulk layer editing, and a formatting brush.

@@ -4,19 +4,23 @@
 
 # Cardchanter Studio
 
-**By Unauthorized Alchemy**
+<img src="site/assets/branding/unauthorized-alchemy.svg" width="36" height="36" alt="" />
+
+**By [Unauthorized Alchemy](https://github.com/Unauthorized-Alchemy), an independent software studio**
+
+*Useful software. Questionable rituals.*
 
 Cardchanter Studio is a desktop studio for creating components for board games and tabletop RPGs. Design cards, tokens, boards, and character sheets, keep them together in one project, and prepare them for print.
 
-Cardchanter Studio is free to use and closed source. Supporting development is voluntary. [Terms of use](TERMS.md)
+Cardchanter Studio is free to use and closed source. [Terms of use](TERMS.md)
 
 ## Public download
 
-**[Download Cardchanter Studio V1.0 for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0)**
+**[Download Cardchanter Studio V1.0 for Windows x64](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v1.0.0)**
 
 V1.0 (1.0.0) is the first stable release. Choose Installer or Portable. Both include all four editors and the editable Ash Watch sample.
 
-[V1.0 setup guide](docs/QUICKSTART.md) · [All public releases](https://github.com/GraelKain/Cardchanter-Studio/releases) · [Earlier V6 test build](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)
+[V1.0 setup guide](docs/QUICKSTART.md) · [All public releases](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases) · [Earlier V6 test build](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1)
 
 ## Four editors in V1.0
 
@@ -45,4 +49,10 @@ The screenshot shows the V1.0 card editor. [Earlier light-theme screenshot](site
 
 ![Cardchanter Studio V1.0 card editor with layers and properties](site/assets/v1/en/editor.webp)
 
-[Card showcase](SHOWCASE.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Website](https://graelkain.github.io/Cardchanter-Studio/) · [Feedback on GitHub](https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose)
+## Support development
+
+Support is voluntary. All editors and export features remain free. You can help by reporting problems or sharing feedback about your workflow. [Feedback on GitHub](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)
+
+<!-- Add verified external support links here and in README.ru.md and the two homepages. -->
+
+[Card showcase](SHOWCASE.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Website](https://unauthorized-alchemy.github.io/Cardchanter-Studio/)

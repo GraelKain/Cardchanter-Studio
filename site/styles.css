@@ -299,6 +299,7 @@ button { font: inherit; }
 .footer-inner { min-height: 84px; }
 .byline { display: flex; align-items: center; gap: 9px; font-size: .88rem; }
 .byline img { flex: none; }
+.studio-tagline { display: block; color: var(--muted); }
 
 .collection-header { padding-block: 54px 24px; }
 .collection-header .back { display: inline-block; margin-bottom: 24px; }

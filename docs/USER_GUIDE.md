@@ -2,7 +2,7 @@
 
 # Cardchanter Studio user guide
 
-This guide covers the card editor in the public V6 Portable test build. See the [V1.0 overview](../README.md#four-editors-in-v10) for the planned first stable release with four editors.
+This guide covers the card editor in the earlier V6 Portable test build. For V1.0, see the [setup guide](QUICKSTART.md).
 
 ## Download and start
 

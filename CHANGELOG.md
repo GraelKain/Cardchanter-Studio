@@ -2,11 +2,12 @@
 
 # Changelog
 
-## V1.0 · in preparation
+## V1.0 · 1.0.0
 
-- Preparing the first stable Windows x64 release with Installer and Portable distributions.
+- First stable Windows x64 release with [Installer and Portable distributions](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0).
 - The four editors share a local project. The Ash Watch is included as a demonstration project.
 - Added an About dialog with the application version and configured the Installer to open associated `.ccht` project files.
+- Theme and print preferences persist across sessions. The uninstaller removes its own file association and preserves another application’s registration.
 
 ## After V1 RC · earlier development
 

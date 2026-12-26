@@ -12,11 +12,11 @@ Cardchanter Studio бесплатна, исходный код закрыт. П�
 
 ## Публичная сборка
 
-**[Скачать V6 Portable для Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)**
+**[Скачать Cardchanter Studio V1.0 для Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0)**
 
-V6 Portable — доступная публичная тестовая сборка с редактором карточек. **V1.0** с четырьмя редакторами готовится как первый стабильный выпуск. Сборка проходит релизное тестирование и пока недоступна для скачивания.
+V1.0 (1.0.0) — первый стабильный выпуск. Доступны Installer и Portable. В каждой поставке есть четыре редактора и редактируемый пример «Пепельный дозор».
 
-[Руководство по V6](docs/USER_GUIDE.ru.md) · [Все публичные релизы](https://github.com/GraelKain/Cardchanter-Studio/releases)
+[Руководство по запуску V1.0](docs/QUICKSTART.ru.md) · [Все публичные релизы](https://github.com/GraelKain/Cardchanter-Studio/releases) · [Предыдущая тестовая сборка V6](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)
 
 ## Четыре редактора в V1.0
 
@@ -41,7 +41,7 @@ V6 Portable — доступная публичная тестовая сбор�
 
 ## Как выглядит редактор карточек
 
-Снимок сделан в тестируемой сборке V1.0. [Светлая тема в более ранней сборке](site/assets/screenshots/editor-light.png)
+На снимке редактор карточек V1.0. [Светлая тема в более ранней сборке](site/assets/screenshots/editor-light.png)
 
 ![Редактор карточек Cardchanter Studio V1.0 с панелями слоёв и свойств](site/assets/v1/ru/editor.webp)
 

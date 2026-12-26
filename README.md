@@ -12,11 +12,11 @@ Cardchanter Studio is free to use and closed source. Supporting development is v
 
 ## Public download
 
-**[Download V6 Portable for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)**
+**[Download Cardchanter Studio V1.0 for Windows x64](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0)**
 
-V6 Portable is the available public test build. It includes the card editor. **V1.0** is the planned first stable release, with four editors. It is undergoing release testing and has no public download.
+V1.0 (1.0.0) is the first stable release. Choose Installer or Portable. Both include all four editors and the editable Ash Watch sample.
 
-[V6 user guide](docs/USER_GUIDE.md) · [All public releases](https://github.com/GraelKain/Cardchanter-Studio/releases)
+[V1.0 setup guide](docs/QUICKSTART.md) · [All public releases](https://github.com/GraelKain/Cardchanter-Studio/releases) · [Earlier V6 test build](https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1)
 
 ## Four editors in V1.0
 
@@ -41,7 +41,7 @@ V6 Portable is the available public test build. It includes the card editor. **V
 
 ## Card editor preview
 
-The screenshot shows the V1.0 build in testing. [Earlier light-theme screenshot](site/assets/screenshots/editor-light.png)
+The screenshot shows the V1.0 card editor. [Earlier light-theme screenshot](site/assets/screenshots/editor-light.png)
 
 ![Cardchanter Studio V1.0 card editor with layers and properties](site/assets/v1/en/editor.webp)
 

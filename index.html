@@ -3,129 +3,201 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A local studio for tabletop game and tabletop RPG materials. Design card templates, build decks from data, and export for print.">
+    <meta name="description" content="Design printable cards, tokens, boards, and character sheets for board games and tabletop RPGs in one local project.">
+    <meta name="theme-color" content="#111726">
     <meta name="color-scheme" content="dark">
-    <title>Cardchanter Studio · Local studio for tabletop games</title>
+    <title>Cardchanter Studio V1.0</title>
     <link rel="icon" href="assets/branding/cardchanter-app-64.png" type="image/png">
     <link rel="alternate" hreflang="ru" href="index.ru.html">
     <link rel="stylesheet" href="styles.css">
-    <script defer src="editor-theme.js"></script>
+    <script defer src="image-viewer.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
-      <div class="shell bar">
+      <div class="shell header-inner">
         <a class="brand" href="index.html"><img src="assets/branding/cardchanter-app-64.png" width="36" height="36" alt="">Cardchanter Studio</a>
-        <nav aria-label="Main navigation">
-          <a href="index.html#editor">Editor</a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#editor">Editors</a>
+          <a href="#features">Features</a>
           <a href="showcase.html">Showcase</a>
-          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.md">Guide</a>
+          <a href="#download">Download</a>
         </nav>
         <a class="language" href="index.ru.html" hreflang="ru" lang="ru">Русский</a>
       </div>
     </header>
     <main id="main">
-      <section class="hero shell">
-        <div class="hero-copy">
-          <h1>Make cards for your tabletop game.</h1>
-          <p class="lede">Cardchanter Studio is a local studio for tabletop game and tabletop RPG materials. The card editor is available in V6.</p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1">Download V6 Portable · Windows x64 <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="showcase.html">Explore the showcase</a>
-          </div>
-          <p class="platform">First public test build. Available as a ZIP with an unsigned Portable EXE.</p>
-        </div>
-        <section class="featured" aria-labelledby="featured-title">
-          <div class="featured-head">
-            <h2 id="featured-title">Selected cards</h2>
-          </div>
-          <div class="featured-grid">
-            <figure class="work">
-              <a class="work-image" href="assets/showcase/04-sci-fi.png" aria-label="Open original PNG · Mira Ort">
-                <img src="assets/showcase/04-sci-fi.png" alt="Mira Ort · Science fiction" width="744" height="1039">
-              </a>
-              <figcaption>
-                <p class="genre">Science fiction</p>
-                <h3>Mira Ort</h3>
-                
-              </figcaption>
-            </figure>
-            <figure class="work">
-              <a class="work-image" href="assets/showcase/01-dark-fantasy.png" aria-label="Open original PNG · Eclipse Seal">
-                <img src="assets/showcase/01-dark-fantasy.png" alt="Eclipse Seal · Dark fantasy" width="744" height="1039">
-              </a>
-              <figcaption>
-                <p class="genre">Dark fantasy</p>
-                <h3>Eclipse Seal</h3>
-                
-              </figcaption>
-            </figure>
-            <figure class="work">
-              <a class="work-image" href="assets/showcase/05-modern-minimalism.png" aria-label="Open original PNG · Change of Pace">
-                <img src="assets/showcase/05-modern-minimalism.png" alt="Change of Pace · Modern minimalism" width="744" height="1039">
-              </a>
-              <figcaption>
-                <p class="genre">Modern minimalism</p>
-                <h3>Change of Pace</h3>
-                
-              </figcaption>
-            </figure>
-          </div>
-          <a class="original full-link" href="showcase.html">View the full collection <span aria-hidden="true">↗</span></a>
-        </section>
-      </section>
-      <section class="workspace" id="editor">
-        <div class="shell">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow"><span></span>THE WORKSPACE</p>
-              <h2>From a template to a deck</h2>
-              <p class="lede">Lay out a card, bind its content to data, and preview each record. The screenshots below show an earlier build.</p>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">By Unauthorized Alchemy</p>
+            <h1 id="hero-title">Cardchanter <span>Studio</span></h1>
+            <p class="hero-lede">Design cards, tokens, boards, and character sheets for board games and tabletop RPGs.</p>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0">Download V1.0 <span aria-hidden="true">↗</span></a>
+              <a class="text-link secondary-action" href="#editor">Explore the editors <span aria-hidden="true">↓</span></a>
             </div>
-            <div class="theme-switch" role="group" aria-label="Editor theme" hidden>
-              <button type="button" aria-pressed="true">Dark</button>
-              <button type="button" aria-pressed="false">Light</button>
-            </div>
+            <p class="platform">Windows x64 · Free · V1.0</p>
+            <p class="scope-note">Installer and Portable include the editable Ash Watch sample.</p>
           </div>
-          <div class="editor-images">
-            <a class="screenshot" href="assets/screenshots/editor-dark.png">
-              <img src="assets/screenshots/editor-dark.png" alt="Cardchanter Studio editor in dark mode with layer and properties panels" width="1440" height="900" loading="lazy">
-              <span>Open full-size screenshot <span aria-hidden="true">↗</span></span>
+          <figure class="hero-figure">
+            <a class="image-link" href="assets/v1/en/editor.webp" data-view-image aria-label="View full size · Dark Cardchanter Studio editor with a relic card and its shared back">
+              <img src="assets/v1/en/editor-960.webp" srcset="assets/v1/en/editor-960.webp 960w, assets/v1/en/editor.webp 1920w" sizes="(min-width: 1300px) 800px, (min-width: 900px) 60vw, 94vw" width="1920" height="1080" alt="Dark Cardchanter Studio editor with a relic card and its shared back" fetchpriority="high">
+              <span class="enlarge" aria-hidden="true">↗</span>
             </a>
-            <a class="screenshot" href="assets/screenshots/editor-light.png" hidden>
-              <img src="assets/screenshots/editor-light.png" alt="Cardchanter Studio editor in light mode with a text layer selected" width="1600" height="1000" loading="lazy">
-              <span>Open full-size screenshot <span aria-hidden="true">↗</span></span>
-            </a>
-            <noscript><a class="original" href="assets/screenshots/editor-light.png">Light · Open full-size screenshot <span aria-hidden="true">↗</span></a></noscript>
-          </div>
-          <div class="capabilities">
-            <section><h3>Design the card</h3><p>Start with the wizard or a blank canvas. Style editable layers with text, images, textures, presets, bulk editing, and the formatting brush.</p></section>
-            <section><h3>Build a deck</h3><p>Bind CSV or XLSX data to reusable templates. Browse, search, and filter the table or gallery. Recover interrupted work as a separate project copy.</p></section>
-            <section><h3>Export and print</h3><p>Export PNG, JPEG, or WebP with reusable profiles and filename patterns. Set up duplex PDF print sheets with bleed and crop marks.</p></section>
-          </div>
+            <figcaption><strong>V1.0 interface</strong><span>Cards · The Ash Watch</span></figcaption>
+          </figure>
         </div>
       </section>
-      <section class="distribution shell">
-        <div>
-          <h2>Official releases and support</h2>
-          <p>Cardchanter Studio is free to use and closed source. Projects and exports work offline without an account. Supporting development is voluntary.</p>
-          <p>The main workflows are available in English and Russian. Some detailed screens and diagnostics are still in Russian.</p>
+
+      <section class="page-section shell" id="editor" aria-labelledby="editor-title">
+        <header class="section-head"><h2 id="editor-title">Four editors. One project.</h2><p>Cardchanter Studio V1.0 includes the cards, tokens, boards, and character sheet editors.</p></header>
+        <div class="editor-grid">
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/en/cards.webp" data-view-image aria-label="View full size · Gallery of six relic cards in the card editor">
+              <img src="assets/v1/en/cards-960.webp" srcset="assets/v1/en/cards-960.webp 960w, assets/v1/en/cards.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Gallery of six relic cards in the card editor" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Cards</h3>
+              <p>Build decks from reusable templates. Bind layers to card records and review each result in the gallery or table.</p>
+              <ul class="feature-tags"><li>CSV and XLSX</li><li>Rich text and inline icons</li><li>Shared backs and batch export</li></ul>
+            </div>
+          </article>
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/en/tokens.webp" data-view-image aria-label="View full size · Round lantern token with a named variant">
+              <img src="assets/v1/en/tokens-960.webp" srcset="assets/v1/en/tokens-960.webp 960w, assets/v1/en/tokens.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Round lantern token with a named variant" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Tokens</h3>
+              <p>Design tokens in preset shapes, with named variants, individual quantities, and editable fronts and backs.</p>
+              <ul class="feature-tags"><li>Seven shapes</li><li>Transparent PNG</li><li>Print sheets with cut outlines</li></ul>
+            </div>
+          </article>
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/en/boards.webp" data-view-image aria-label="View full size · The Flooded Abbey board with a square grid and three labeled markers">
+              <img src="assets/v1/en/boards-960.webp" srcset="assets/v1/en/boards-960.webp 960w, assets/v1/en/boards.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="The Flooded Abbey board with a square grid and three labeled markers" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Boards</h3>
+              <p>Turn an image into a playable location. Align a grid, paint tiles, and mark areas and paths.</p>
+              <ul class="feature-tags"><li>Square and hex grids</li><li>Tiles, zones, and markers</li><li>Tiled PDF print export</li></ul>
+            </div>
+          </article>
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/en/sheets.webp" data-view-image aria-label="View full size · Filled character sheet beside its editable character fields">
+              <img src="assets/v1/en/sheets-960.webp" srcset="assets/v1/en/sheets-960.webp 960w, assets/v1/en/sheets.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Filled character sheet beside its editable character fields" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Character sheets</h3>
+              <p>Lay out reusable multi-page forms and fill separate copies for individual characters.</p>
+              <ul class="feature-tags"><li>Stats, tracks, and checkboxes</li><li>Sections and tables</li><li>Blank and filled PDFs</li></ul>
+            </div>
+          </article>
         </div>
-        <div class="actions">
-          <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose">Send feedback <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="features-section" id="features" aria-labelledby="features-title">
+        <div class="shell page-section">
+          <header class="section-head"><h2 id="features-title">From design to print</h2></header>
+          <div class="feature-grid">
+            <article class="feature"><h3>Work offline</h3><p>Edit, save, and export locally without an account. Embed artwork to keep it with the project.</p></article>
+            <article class="feature"><h3>Build from data</h3><p>Reuse a card template across CSV or XLSX records, apply appearance presets, and export a deck in one batch.</p></article>
+            <article class="feature"><h3>Put icons in text</h3><p>Reuse project icons by alias. Mix them with styled text and adjust their inline spacing.</p></article>
+            <article class="feature"><h3>Reuse your components</h3><p>Save layers, groups, and sheet sections to a local library and insert editable copies.</p></article>
+            <article class="feature"><h3>Recover interrupted work</h3><p>Autosave keeps local snapshots. Recover a snapshot as a separate project copy.</p></article>
+            <article class="feature"><h3>Prepare the print run</h3><p>Set up duplex card and token sheets with cut guides. Print boards at actual size across multiple sheets.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section shell" id="showcase" aria-labelledby="gallery-title">
+        <header class="section-head"><h2 id="gallery-title">Made in Cardchanter Studio</h2></header>
+        <div class="showcase-feature">
+          <a class="image-link" href="assets/ash-watch/en/overview.webp" data-view-image aria-label="View full size · The Ash Watch demonstration with a board map, six relic cards, a character sheet, and tokens">
+              <img src="assets/ash-watch/en/overview-960.webp" srcset="assets/ash-watch/en/overview-960.webp 960w, assets/ash-watch/en/overview.webp 1920w" sizes="(min-width: 1150px) 820px, (min-width: 850px) 65vw, 94vw" width="1920" height="1080" alt="The Ash Watch demonstration with a board map, six relic cards, a character sheet, and tokens" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+          <div class="showcase-copy"><p class="eyebrow">V1.0 demo project</p><h3>The Ash Watch</h3><p>Six relic cards, five token designs, a flooded abbey, and a character sheet. All four component types share one dark fantasy project.</p><a class="text-link" href="showcase.html">Explore the full showcase <span aria-hidden="true">→</span></a></div>
+        </div>
+        <div class="legacy-head"><h3>Other styles</h3><p>Earlier card designs, from dark fantasy to modern minimalism.</p></div>
+        <div class="legacy-grid">
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/01-dark-fantasy.png" data-view-image aria-label="View full size · Eclipse Seal">
+              <img src="assets/showcase/01-dark-fantasy-400.webp" width="400" height="559" alt="Eclipse Seal · Dark fantasy" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Dark fantasy</p><h3>Eclipse Seal</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/02-cyberpunk.png" data-view-image aria-label="View full size · Neural Overclock">
+              <img src="assets/showcase/02-cyberpunk-400.webp" width="400" height="559" alt="Neural Overclock · Cyberpunk" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Cyberpunk</p><h3>Neural Overclock</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/03-medieval-rpg.png" data-view-image aria-label="View full size · Warden’s Key">
+              <img src="assets/showcase/03-medieval-rpg-400.webp" width="400" height="559" alt="Warden’s Key · Medieval RPG" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Medieval RPG</p><h3>Warden’s Key</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/04-sci-fi.png" data-view-image aria-label="View full size · Mira Ort">
+              <img src="assets/showcase/04-sci-fi-400.webp" width="400" height="559" alt="Mira Ort · Science fiction" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Science fiction</p><h3>Mira Ort</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/05-modern-minimalism.png" data-view-image aria-label="View full size · Change of Pace">
+              <img src="assets/showcase/05-modern-minimalism-400.webp" width="400" height="559" alt="Change of Pace · Modern minimalism" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Modern minimalism</p><h3>Change of Pace</h3></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="download-section" id="download" aria-labelledby="download-title">
+        <div class="shell page-section">
+          <header class="section-head"><h2 id="download-title">Download and support</h2></header>
+          <div class="download-grid">
+            <article class="download-card">
+              <p class="eyebrow">Windows x64</p><h3>Cardchanter Studio V1.0</h3><p>Choose Installer or Portable. Extract the ZIP and run the matching EXE. Open the included Ash Watch project from the File menu.</p>
+              <div class="actions"><a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0">Installer and Portable <span aria-hidden="true">↗</span></a></div>
+              <div class="inline-links"><a href="https://github.com/GraelKain/Cardchanter-Studio/blob/v1.0.0/docs/QUICKSTART.md">Setup guide</a><a href="https://github.com/GraelKain/Cardchanter-Studio/releases">All GitHub releases</a></div>
+            </article>
+            <article class="support-card">
+              <h3>Feedback and support</h3><p>Cardchanter Studio is free to use and closed source. Supporting development is voluntary. Reports about bugs and usability are welcome on GitHub.</p>
+              <a class="text-link" href="https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose">Feedback and bug reports <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
         </div>
       </section>
     </main>
     <footer class="site-footer">
-      <div class="shell bar">
-        <a class="brand" href="index.html"><img src="assets/branding/cardchanter-app-64.png" width="30" height="30" alt="">Cardchanter Studio</a>
-        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="32" height="32" alt=""><span>Cardchanter Studio by Unauthorized Alchemy<small>Useful software. Questionable rituals.</small></span></p>
+      <div class="shell footer-inner">
+        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="36" height="36" alt="">Cardchanter Studio by Unauthorized Alchemy</p>
         <nav aria-label="Project links">
           <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/ROADMAP.md">Roadmap</a>
           <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/CHANGELOG.md">Changelog</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/TERMS.md">Terms of use</a>
         </nav>
       </div>
     </footer>
+    <dialog class="image-viewer" aria-label="View full size">
+      <div class="viewer-content">
+        <div class="viewer-toolbar">
+          <a class="text-link" data-original href="#" target="_blank" rel="noopener">Open at original size <span aria-hidden="true">↗</span></a>
+          <button class="close-viewer" type="button" aria-label="Close image">×</button>
+        </div>
+        <img data-viewed-image alt="">
+      </div>
+    </dialog>
   </body>
 </html>

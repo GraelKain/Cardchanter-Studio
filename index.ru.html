@@ -3,129 +3,201 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Локальная студия создания игровых материалов для настольных игр и НРИ. Оформляйте шаблоны, собирайте колоды из данных и готовьте их к печати.">
+    <meta name="description" content="Создавайте и готовьте к печати карточки, жетоны, игровые поля и листы персонажей в одном локальном проекте.">
+    <meta name="theme-color" content="#111726">
     <meta name="color-scheme" content="dark">
-    <title>Cardchanter Studio · Локальная студия для настольных игр</title>
+    <title>Cardchanter Studio V1.0</title>
     <link rel="icon" href="assets/branding/cardchanter-app-64.png" type="image/png">
     <link rel="alternate" hreflang="en" href="index.html">
     <link rel="stylesheet" href="styles.css">
-    <script defer src="editor-theme.js"></script>
+    <script defer src="image-viewer.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Перейти к содержимому</a>
     <header class="site-header">
-      <div class="shell bar">
+      <div class="shell header-inner">
         <a class="brand" href="index.ru.html"><img src="assets/branding/cardchanter-app-64.png" width="36" height="36" alt="">Cardchanter Studio</a>
-        <nav aria-label="Основная навигация">
-          <a href="index.ru.html#editor">Редактор</a>
-          <a href="showcase.ru.html">Галерея работ</a>
-          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/docs/USER_GUIDE.ru.md">Руководство</a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#editor">Редакторы</a>
+          <a href="#features">Возможности</a>
+          <a href="showcase.ru.html">Галерея</a>
+          <a href="#download">Скачать</a>
         </nav>
         <a class="language" href="index.html" hreflang="en" lang="en">English</a>
       </div>
     </header>
     <main id="main">
-      <section class="hero shell">
-        <div class="hero-copy">
-          <h1>Создавайте карточки для настольных игр.</h1>
-          <p class="lede">Cardchanter Studio — локальная студия создания игровых материалов для настольных игр и НРИ. В V6 доступен редактор карточек.</p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v6-test.1">Скачать V6 Portable · Windows x64 <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="showcase.ru.html">Смотреть галерею</a>
-          </div>
-          <p class="platform">Первая публичная тестовая сборка. В ZIP входит Portable EXE без цифровой подписи.</p>
-        </div>
-        <section class="featured" aria-labelledby="featured-title">
-          <div class="featured-head">
-            <h2 id="featured-title">Избранные работы</h2>
-          </div>
-          <div class="featured-grid">
-            <figure class="work">
-              <a class="work-image" href="assets/showcase/04-sci-fi.png" aria-label="Открыть оригинал PNG · Мира Орт">
-                <img src="assets/showcase/04-sci-fi.png" alt="Мира Орт · Научная фантастика" width="744" height="1039">
-              </a>
-              <figcaption>
-                <p class="genre">Научная фантастика</p>
-                <h3>Мира Орт</h3>
-                
-              </figcaption>
-            </figure>
-            <figure class="work">
-              <a class="work-image" href="assets/showcase/01-dark-fantasy.png" aria-label="Открыть оригинал PNG · Печать затмения">
-                <img src="assets/showcase/01-dark-fantasy.png" alt="Печать затмения · Тёмное фэнтези" width="744" height="1039">
-              </a>
-              <figcaption>
-                <p class="genre">Тёмное фэнтези</p>
-                <h3>Печать затмения</h3>
-                
-              </figcaption>
-            </figure>
-            <figure class="work">
-              <a class="work-image" href="assets/showcase/05-modern-minimalism.png" aria-label="Открыть оригинал PNG · Смена темпа">
-                <img src="assets/showcase/05-modern-minimalism.png" alt="Смена темпа · Современный минимализм" width="744" height="1039">
-              </a>
-              <figcaption>
-                <p class="genre">Современный минимализм</p>
-                <h3>Смена темпа</h3>
-                
-              </figcaption>
-            </figure>
-          </div>
-          <a class="original full-link" href="showcase.ru.html">Открыть всю коллекцию <span aria-hidden="true">↗</span></a>
-        </section>
-      </section>
-      <section class="workspace" id="editor">
-        <div class="shell">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow"><span></span>РАБОЧАЯ ОБЛАСТЬ</p>
-              <h2>От шаблона до колоды</h2>
-              <p class="lede">Оформите карточку, привяжите её содержимое к данным и проверьте каждую запись. Ниже снимки из более ранней сборки.</p>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">От Unauthorized Alchemy</p>
+            <h1 id="hero-title">Cardchanter <span>Studio</span></h1>
+            <p class="hero-lede">Создавайте карточки, жетоны, игровые поля и листы персонажей для настольных игр и НРИ.</p>
+            <div class="actions">
+              <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0">Скачать V1.0 <span aria-hidden="true">↗</span></a>
+              <a class="text-link secondary-action" href="#editor">Посмотреть редакторы <span aria-hidden="true">↓</span></a>
             </div>
-            <div class="theme-switch" role="group" aria-label="Тема редактора" hidden>
-              <button type="button" aria-pressed="true">Тёмная</button>
-              <button type="button" aria-pressed="false">Светлая</button>
-            </div>
+            <p class="platform">Windows x64 · Бесплатно · V1.0</p>
+            <p class="scope-note">В Installer и Portable входит редактируемый пример «Пепельный дозор».</p>
           </div>
-          <div class="editor-images">
-            <a class="screenshot" href="assets/screenshots/editor-dark.png">
-              <img src="assets/screenshots/editor-dark.png" alt="Редактор Cardchanter Studio в тёмной теме с панелями слоёв и свойств" width="1440" height="900" loading="lazy">
-              <span>Открыть снимок в полном размере <span aria-hidden="true">↗</span></span>
+          <figure class="hero-figure">
+            <a class="image-link" href="assets/v1/ru/editor.webp" data-view-image aria-label="В полном размере · Тёмная тема Cardchanter Studio с карточкой реликвии и общей рубашкой">
+              <img src="assets/v1/ru/editor-960.webp" srcset="assets/v1/ru/editor-960.webp 960w, assets/v1/ru/editor.webp 1920w" sizes="(min-width: 1300px) 800px, (min-width: 900px) 60vw, 94vw" width="1920" height="1080" alt="Тёмная тема Cardchanter Studio с карточкой реликвии и общей рубашкой" fetchpriority="high">
+              <span class="enlarge" aria-hidden="true">↗</span>
             </a>
-            <a class="screenshot" href="assets/screenshots/editor-light.png" hidden>
-              <img src="assets/screenshots/editor-light.png" alt="Редактор Cardchanter Studio в светлой теме с выбранным текстовым слоем" width="1600" height="1000" loading="lazy">
-              <span>Открыть снимок в полном размере <span aria-hidden="true">↗</span></span>
-            </a>
-            <noscript><a class="original" href="assets/screenshots/editor-light.png">Светлая · Открыть снимок в полном размере <span aria-hidden="true">↗</span></a></noscript>
-          </div>
-          <div class="capabilities">
-            <section><h3>Оформите карточку</h3><p>Начните с мастера или пустого холста. Используйте редактируемые слои, текст, изображения, текстуры, пресеты, массовую правку и кисть оформления.</p></section>
-            <section><h3>Соберите колоду</h3><p>Привяжите данные CSV или XLSX к шаблонам. Просматривайте карточки в таблице или галерее с поиском и фильтрами. Восстанавливайте работу отдельной копией.</p></section>
-            <section><h3>Экспортируйте и печатайте</h3><p>Экспортируйте PNG, JPEG и WebP с профилями и шаблонами имён. Готовьте двусторонние листы PDF с вылетами и метками реза.</p></section>
-          </div>
+            <figcaption><strong>Интерфейс V1.0</strong><span>Карточки · Пепельный дозор</span></figcaption>
+          </figure>
         </div>
       </section>
-      <section class="distribution shell">
-        <div>
-          <h2>Официальные релизы и обратная связь</h2>
-          <p>Cardchanter Studio бесплатна, исходный код закрыт. Проекты и экспорт работают локально без аккаунта. Поддержка разработки добровольная.</p>
-          <p>Основные сценарии доступны на русском и английском. Часть подробных окон и диагностики пока на русском.</p>
+
+      <section class="page-section shell" id="editor" aria-labelledby="editor-title">
+        <header class="section-head"><h2 id="editor-title">Четыре редактора в одном проекте</h2><p>Cardchanter Studio V1.0 включает редакторы карточек, жетонов, игровых полей и листов персонажей.</p></header>
+        <div class="editor-grid">
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/ru/cards.webp" data-view-image aria-label="В полном размере · Галерея шести реликвий в редакторе карточек">
+              <img src="assets/v1/ru/cards-960.webp" srcset="assets/v1/ru/cards-960.webp 960w, assets/v1/ru/cards.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Галерея шести реликвий в редакторе карточек" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Карточки</h3>
+              <p>Соберите колоду из шаблонов. Свяжите слои с записями и проверьте каждую карточку в галерее или таблице.</p>
+              <ul class="feature-tags"><li>CSV и XLSX</li><li>Форматированный текст и инлайн-иконки</li><li>Общая рубашка и массовый экспорт</li></ul>
+            </div>
+          </article>
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/ru/tokens.webp" data-view-image aria-label="В полном размере · Круглый жетон с фонарём и выбранным вариантом">
+              <img src="assets/v1/ru/tokens-960.webp" srcset="assets/v1/ru/tokens-960.webp 960w, assets/v1/ru/tokens.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Круглый жетон с фонарём и выбранным вариантом" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Жетоны</h3>
+              <p>Создавайте жетоны готовых форм с именованными вариантами, отдельными тиражами и редактируемыми лицевой и оборотной сторонами.</p>
+              <ul class="feature-tags"><li>Семь форм</li><li>Прозрачный PNG</li><li>Печатные листы с контурами реза</li></ul>
+            </div>
+          </article>
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/ru/boards.webp" data-view-image aria-label="В полном размере · Поле «Затопленное аббатство» с квадратной сеткой и тремя подписанными маркерами">
+              <img src="assets/v1/ru/boards-960.webp" srcset="assets/v1/ru/boards-960.webp 960w, assets/v1/ru/boards.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Поле «Затопленное аббатство» с квадратной сеткой и тремя подписанными маркерами" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Игровые поля</h3>
+              <p>Превратите изображение в игровую локацию. Настройте сетку, нарисуйте тайлы и разметьте зоны и дорожки.</p>
+              <ul class="feature-tags"><li>Квадратные и гексагональные сетки</li><li>Тайлы, зоны и маркеры</li><li>Печатный PDF с разбиением на листы</li></ul>
+            </div>
+          </article>
+          <article class="editor-card">
+            <a class="image-link" href="assets/v1/ru/sheets.webp" data-view-image aria-label="В полном размере · Заполненный лист персонажа рядом с панелью редактируемых полей">
+              <img src="assets/v1/ru/sheets-960.webp" srcset="assets/v1/ru/sheets-960.webp 960w, assets/v1/ru/sheets.webp 1920w" sizes="(min-width: 900px) 594px, 94vw" width="1920" height="1080" alt="Заполненный лист персонажа рядом с панелью редактируемых полей" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <div class="editor-copy">
+              <h3>Листы персонажей</h3>
+              <p>Компонуйте многостраничные бланки и заполняйте отдельные экземпляры для разных персонажей.</p>
+              <ul class="feature-tags"><li>Характеристики, шкалы и флажки</li><li>Секции и таблицы</li><li>Пустые и заполненные PDF</li></ul>
+            </div>
+          </article>
         </div>
-        <div class="actions">
-          <a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose">Оставить отзыв <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="features-section" id="features" aria-labelledby="features-title">
+        <div class="shell page-section">
+          <header class="section-head"><h2 id="features-title">От макета до печати</h2></header>
+          <div class="feature-grid">
+            <article class="feature"><h3>Работайте офлайн</h3><p>Редактируйте, сохраняйте и экспортируйте локально без аккаунта. Встраивайте иллюстрации в файл проекта.</p></article>
+            <article class="feature"><h3>Создавайте карточки из данных</h3><p>Заполняйте шаблон записями CSV или XLSX, применяйте пресеты оформления и экспортируйте колоду одним набором.</p></article>
+            <article class="feature"><h3>Вставляйте иконки в текст</h3><p>Назначайте иконкам алиасы. Сочетайте их с форматированным текстом и настраивайте отступы в строке.</p></article>
+            <article class="feature"><h3>Используйте компоненты повторно</h3><p>Сохраняйте слои, группы и секции листов персонажей в локальной библиотеке и вставляйте редактируемые копии.</p></article>
+            <article class="feature"><h3>Восстанавливайте работу после сбоя</h3><p>Автосохранение создаёт локальные снимки. Выбранный снимок можно восстановить отдельной копией.</p></article>
+            <article class="feature"><h3>Готовьте тираж к печати</h3><p>Настройте двусторонние листы для карточек и жетонов с метками реза. Печатайте поля в фактическом масштабе на нескольких листах.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section shell" id="showcase" aria-labelledby="gallery-title">
+        <header class="section-head"><h2 id="gallery-title">Сделано в Cardchanter Studio</h2></header>
+        <div class="showcase-feature">
+          <a class="image-link" href="assets/ash-watch/ru/overview.webp" data-view-image aria-label="В полном размере · Проект «Пепельный дозор» с картой, шестью карточками, листом персонажа и жетонами">
+              <img src="assets/ash-watch/ru/overview-960.webp" srcset="assets/ash-watch/ru/overview-960.webp 960w, assets/ash-watch/ru/overview.webp 1920w" sizes="(min-width: 1150px) 820px, (min-width: 850px) 65vw, 94vw" width="1920" height="1080" alt="Проект «Пепельный дозор» с картой, шестью карточками, листом персонажа и жетонами" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+          <div class="showcase-copy"><p class="eyebrow">Демонстрационный проект V1.0</p><h3>Пепельный дозор</h3><p>Шесть карточек реликвий, пять дизайнов жетонов, затопленное аббатство и лист персонажа собраны в одном проекте в стиле тёмного фэнтези.</p><a class="text-link" href="showcase.ru.html">Открыть всю галерею <span aria-hidden="true">→</span></a></div>
+        </div>
+        <div class="legacy-head"><h3>Другие стили</h3><p>Ранние работы, от тёмного фэнтези до современного минимализма.</p></div>
+        <div class="legacy-grid">
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/01-dark-fantasy.png" data-view-image aria-label="В полном размере · Печать затмения">
+              <img src="assets/showcase/01-dark-fantasy-400.webp" width="400" height="559" alt="Печать затмения · Тёмное фэнтези" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Тёмное фэнтези</p><h3>Печать затмения</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/02-cyberpunk.png" data-view-image aria-label="В полном размере · Нейронный разгон">
+              <img src="assets/showcase/02-cyberpunk-400.webp" width="400" height="559" alt="Нейронный разгон · Киберпанк" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Киберпанк</p><h3>Нейронный разгон</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/03-medieval-rpg.png" data-view-image aria-label="В полном размере · Ключ смотрителя">
+              <img src="assets/showcase/03-medieval-rpg-400.webp" width="400" height="559" alt="Ключ смотрителя · Средневековая НРИ" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Средневековая НРИ</p><h3>Ключ смотрителя</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/04-sci-fi.png" data-view-image aria-label="В полном размере · Мира Орт">
+              <img src="assets/showcase/04-sci-fi-400.webp" width="400" height="559" alt="Мира Орт · Научная фантастика" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Научная фантастика</p><h3>Мира Орт</h3></figcaption>
+          </figure>
+          <figure class="legacy-card">
+            <a class="image-link" href="assets/showcase/05-modern-minimalism.png" data-view-image aria-label="В полном размере · Смена темпа">
+              <img src="assets/showcase/05-modern-minimalism-400.webp" width="400" height="559" alt="Смена темпа · Современный минимализм" loading="lazy" decoding="async">
+              <span class="enlarge" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><p class="legacy-genre">Современный минимализм</p><h3>Смена темпа</h3></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="download-section" id="download" aria-labelledby="download-title">
+        <div class="shell page-section">
+          <header class="section-head"><h2 id="download-title">Скачивание и поддержка</h2></header>
+          <div class="download-grid">
+            <article class="download-card">
+              <p class="eyebrow">Windows x64</p><h3>Cardchanter Studio V1.0</h3><p>Выберите Installer или Portable. Распакуйте ZIP и запустите соответствующий EXE. Пример «Пепельный дозор» открывается из меню «Файл».</p>
+              <div class="actions"><a class="button primary" href="https://github.com/GraelKain/Cardchanter-Studio/releases/tag/v1.0.0">Installer и Portable <span aria-hidden="true">↗</span></a></div>
+              <div class="inline-links"><a href="https://github.com/GraelKain/Cardchanter-Studio/blob/v1.0.0/docs/QUICKSTART.ru.md">Руководство по запуску</a><a href="https://github.com/GraelKain/Cardchanter-Studio/releases">Все релизы на GitHub</a></div>
+            </article>
+            <article class="support-card">
+              <h3>Обратная связь и поддержка</h3><p>Cardchanter Studio распространяется бесплатно с закрытым исходным кодом. Поддержка разработки добровольная. Об ошибках и неудобствах можно сообщить на GitHub.</p>
+              <a class="text-link" href="https://github.com/GraelKain/Cardchanter-Studio/issues/new/choose">Обратная связь и сообщения об ошибках <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
         </div>
       </section>
     </main>
     <footer class="site-footer">
-      <div class="shell bar">
-        <a class="brand" href="index.ru.html"><img src="assets/branding/cardchanter-app-64.png" width="30" height="30" alt="">Cardchanter Studio</a>
-        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="32" height="32" alt=""><span>Cardchanter Studio by Unauthorized Alchemy<small>Полезный софт. Сомнительные ритуалы.</small></span></p>
+      <div class="shell footer-inner">
+        <p class="byline"><img src="assets/branding/unauthorized-alchemy.svg" width="36" height="36" alt="">Cardchanter Studio by Unauthorized Alchemy</p>
         <nav aria-label="Ссылки проекта">
           <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/ROADMAP.ru.md">Дорожная карта</a>
           <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/CHANGELOG.ru.md">История изменений</a>
+          <a href="https://github.com/GraelKain/Cardchanter-Studio/blob/main/TERMS.ru.md">Условия использования</a>
         </nav>
       </div>
     </footer>
+    <dialog class="image-viewer" aria-label="В полном размере">
+      <div class="viewer-content">
+        <div class="viewer-toolbar">
+          <a class="text-link" data-original href="#" target="_blank" rel="noopener">Открыть в исходном размере <span aria-hidden="true">↗</span></a>
+          <button class="close-viewer" type="button" aria-label="Закрыть изображение">×</button>
+        </div>
+        <img data-viewed-image alt="">
+      </div>
+    </dialog>
   </body>
 </html>

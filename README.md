@@ -20,7 +20,7 @@ Cardchanter Studio is free to use and closed source. [Terms of use](TERMS.md)
 
 V1.0 (1.0.0) is the first stable release. Choose Installer or Portable. Both include all four editors and the editable Ash Watch sample.
 
-[V1.0 setup guide](docs/QUICKSTART.md) · [All public releases](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases) · [Earlier V6 test build](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1)
+[V1.0 setup guide](docs/QUICKSTART.md) · [SHA-256 checksums](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/download/v1.0.0/SHA256SUMS.txt)
 
 ## Four editors in V1.0
 

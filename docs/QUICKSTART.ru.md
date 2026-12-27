@@ -15,4 +15,4 @@ Cardchanter Studio разрабатывает [Unauthorized Alchemy](https://git
 
 Закройте приложение и сохраните копии проектов, связанных ресурсов и профиля `%APPDATA%\gatekeeper`. Для Installer используйте тот же режим и папку установки. Для Portable распакуйте новый ZIP в отдельную папку. Программа удаления сохраняет профиль. Храните проекты вне папки установки.
 
-Открывайте старые проекты в V1.0 из копии. Сохраните оригинал, если он понадобится в предыдущей версии. [Руководство по V6](USER_GUIDE.ru.md) · [Сообщить об ошибке](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)
+Открывайте старые проекты в V1.0 из копии. Сохраните оригинал, если он понадобится в предыдущей версии. [Руководство по редактору карточек](USER_GUIDE.ru.md) · [Сообщить об ошибке](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)

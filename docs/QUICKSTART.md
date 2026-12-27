@@ -15,4 +15,4 @@ The executables are unsigned. Windows may display a warning. Keep Windows securi
 
 Close the app and back up your projects, linked resources, and `%APPDATA%\gatekeeper` profile. For Installer, use the same installation scope and folder. For Portable, extract the new ZIP into a separate folder. The uninstaller retains the user profile. Keep projects outside the installation folder.
 
-When opening an older project in V1.0, start from a copy. Keep the original if you still need to open it in an older version. [V6 guide](USER_GUIDE.md) · [Report an issue](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)
+When opening an older project in V1.0, start from a copy. Keep the original if you still need to open it in an older version. [Card editor guide](USER_GUIDE.md) · [Report an issue](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/issues/new/choose)

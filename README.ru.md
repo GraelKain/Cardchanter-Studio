@@ -20,7 +20,7 @@ Cardchanter Studio бесплатна, исходный код закрыт. [У
 
 V1.0 (1.0.0) — первый стабильный выпуск. Доступны Installer и Portable. В каждой поставке есть четыре редактора и редактируемый пример «Пепельный дозор».
 
-[Руководство по запуску V1.0](docs/QUICKSTART.ru.md) · [Все публичные релизы](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases) · [Предыдущая тестовая сборка V6](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1)
+[Руководство по запуску V1.0](docs/QUICKSTART.ru.md) · [Контрольные суммы SHA-256](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/download/v1.0.0/SHA256SUMS.txt)
 
 ## Четыре редактора в V1.0
 

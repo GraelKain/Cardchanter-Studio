@@ -39,7 +39,7 @@ V1 RC brought together the card, token, board, and character sheet editors in a 
 
 ## V6 Portable · public test
 
-[Windows x64 download and release notes](https://github.com/Unauthorized-Alchemy/Cardchanter-Studio/releases/tag/v6-test.1)
+The Windows x64 test build was retired from public distribution.
 
 - Card creation wizard with editable starter designs and a blank-canvas option.
 - Data-driven appearance presets, bulk layer editing, and a formatting brush.
